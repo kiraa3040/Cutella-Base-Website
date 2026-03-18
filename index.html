@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cutella Studio - Digital Printing Profesional</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="script.js" defer></script>
+  </head>
+
+  <body class="font-sans bg-white">
+    <!-- Navigation -->
+    <nav
+      class="fixed w-full top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100"
+    >
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="flex justify-between items-center h-20">
+          <div class="flex items-center space-x-3">
+            <div class="w-10 h-10 rounded-xl flex items-center justify-center">
+              <img
+                src="asset/mark-logo.png"
+                alt="Cutella Studio"
+                class="w-6 h-6"
+              />
+            </div>
+            <span class="text-2xl font-bold gradient-text">Cutella Studio</span>
+          </div>
+
+          <div class="hidden md:flex items-center space-x-8">
+            <a
+              href="#home"
+              class="text-gray-600 hover:text-purple-600 font-medium transition-colors"
+              >Beranda</a
+            >
+            <a
+              href="#services"
+              class="text-gray-600 hover:text-purple-600 font-medium transition-colors"
+              >Layanan</a
+            >
+            <a
+              href="#portfolio"
+              class="text-gray-600 hover:text-purple-600 font-medium transition-colors"
+              >Portfolio</a
+            >
+            <button
+              onclick="scrollToSection('contact')"
+              class="gradient-bg text-white px-6 py-2.5 rounded-full font-medium minimal-button hover:shadow-lg transition-all"
+            >
+              Kontak
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-full pt-20 relative overflow-hidden">
+      <!-- Background Elements -->
+      <div
+        class="absolute top-20 right-10 w-72 h-72 gradient-bg opacity-10 blob floating-animation"
+      ></div>
+      <div
+        class="absolute bottom-20 left-10 w-96 h-96 gradient-bg opacity-5 blob"
+        style="animation-delay: -3s"
+      ></div>
+
+      <div class="max-w-6xl mx-auto px-6 py-20">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          <!-- Left Content -->
+          <div class="fade-up">
+            <div
+              class="inline-flex items-center space-x-2 bg-purple-50 text-purple-600 px-4 py-2 rounded-full text-sm font-medium mb-4"
+            >
+              <span>Digital Printing Terpercaya</span>
+            </div>
+
+            <h1
+              class="text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight"
+            >
+              <spann class="mb-2">Custom Ur</spann>
+              <span class="gradient-text">Creations</span>
+              <span>for All Occasions</span>
+            </h1>
+
+            <p class="text-xl text-gray-600 mb-10 leading-relaxed">
+              Partner terpercaya untuk semua kebutuhan digital printing
+              berkualitas tinggi dan hasil yang memukau.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4">
+              <button
+                onclick="scrollToSection('services')"
+                class="gradient-bg text-white px-8 py-4 rounded-full font-semibold minimal-button hover:shadow-xl transition-all"
+              >
+                Jelajahi Layanan
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Visual -->
+          <div class="relative fade-up" style="animation-delay: 0.2s">
+            <div class="relative z-10">
+              <div class="grid grid-cols-2 gap-6">
+                <div class="space-y-6">
+                  <div class="bg-white rounded-2xl p-6 shadow-lg card-minimal">
+                    <div
+                      class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center mb-4"
+                    >
+                      <svg
+                        class="w-6 h-6 text-white"
+                        fill="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"
+                        />
+                      </svg>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">
+                      Banner Premium
+                    </h3>
+                    <p class="text-sm text-gray-600">
+                      Kualitas tinggi & tahan lama
+                    </p>
+                  </div>
+
+                  <div class="bg-white rounded-2xl p-6 shadow-lg card-minimal">
+                    <div
+                      class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center mb-4"
+                    >
+                      <svg
+                        class="w-6 h-6 text-white"
+                        fill="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                        />
+                      </svg>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">
+                      Merchandise
+                    </h3>
+                    <p class="text-sm text-gray-600">Custom & berkualitas</p>
+                  </div>
+                </div>
+
+                <div class="space-y-6 mt-12">
+                  <div class="bg-white rounded-2xl p-6 shadow-lg card-minimal">
+                    <div
+                      class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center mb-4"
+                    >
+                      <svg
+                        class="w-6 h-6 text-white"
+                        fill="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 2 2h8c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"
+                        />
+                      </svg>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">
+                      Stiker Custom
+                    </h3>
+                    <p class="text-sm text-gray-600">
+                      Cutting presisi dengan kualitas tinggi
+                    </p>
+                  </div>
+
+                  <div class="bg-white rounded-2xl p-6 shadow-lg card-minimal">
+                    <div
+                      class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center mb-4"
+                    >
+                      <svg
+                        class="w-6 h-6 text-white"
+                        fill="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                        />
+                      </svg>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">
+                      Desain Grafis
+                    </h3>
+                    <p class="text-sm text-gray-600">Profesional & kreatif</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center mb-20 fade-up">
+          <div
+            class="inline-flex items-center space-x-2 bg-purple-50 text-purple-600 px-4 py-2 rounded-full text-sm font-medium mb-6"
+          >
+            <span>Layanan Kami</span>
+          </div>
+          <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
+            Solusi Lengkap
+            <span class="gradient-text">Digital Printing</span>
+          </h2>
+          <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+            Dari konsep hingga hasil akhir, kami menyediakan layanan terbaik
+            dengan teknologi terdepan
+          </p>
+        </div>
+
+        <!-- Main Services Grid -->
+        <div class="grid lg:grid-cols-2 gap-8 mb-16">
+          <!-- Featured Service 1 -->
+          <div
+            class="bg-white rounded-3xl p-10 card-minimal service-card group fade-up relative overflow-hidden cursor-pointer"
+            onclick="openServiceModal('idcard')"
+          >
+            <div
+              class="absolute top-0 right-0 w-32 h-32 gradient-bg opacity-10 rounded-full -mr-16 -mt-16"
+            ></div>
+            <div class="relative z-10">
+              <div
+                class="w-20 h-20 gradient-bg rounded-3xl flex items-center justify-center mb-8 service-icon"
+              >
+                <svg
+                  class="w-10 h-10 text-white"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6z"
+                  />
+                </svg>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-900 mb-4">
+                ID Card & Kartu Nama
+              </h3>
+              <p class="text-gray-600 mb-8 text-lg leading-relaxed">
+                ID card profesional dan kartu nama premium dengan bahan
+                berkualitas tinggi
+              </p>
+              <div
+                class="flex items-center text-purple-600 font-semibold group-hover:translate-x-2 transition-transform"
+              >
+                <span
+                  class="bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent font-bold"
+                  >✨ Pelajari lebih lanjut</span
+                >
+                <img src="arrow-right.png" alt="Arrow" class="w-5 h-5 ml-2" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Featured Service 2 -->
+          <div
+            class="bg-white rounded-3xl p-10 card-minimal service-card group fade-up relative overflow-hidden cursor-pointer"
+            style="animation-delay: 0.1s"
+            onclick="openServiceModal('merchandise')"
+          >
+            <div
+              class="absolute top-0 right-0 w-32 h-32 gradient-bg opacity-10 rounded-full -mr-16 -mt-16"
+            ></div>
+            <div class="relative z-10">
+              <div
+                class="w-20 h-20 gradient-bg rounded-3xl flex items-center justify-center mb-8 service-icon"
+              >
+                <svg
+                  class="w-10 h-10 text-white"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                  />
+                </svg>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-900 mb-4">
+                Merchandise Premium
+              </h3>
+              <p class="text-gray-600 mb-8 text-lg leading-relaxed">
+                Kaos, mug, tote bag custom berkualitas premium untuk promosi
+                bisnis dan souvenir dengan berbagai pilihan bahan
+              </p>
+              <div
+                class="flex items-center text-purple-600 font-semibold group-hover:translate-x-2 transition-transform"
+              >
+                <span
+                  class="bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent font-bold"
+                  >✨ Pelajari lebih lanjut</span
+                >
+                <img src="arrow-right.png" alt="Arrow" class="w-5 h-5 ml-2" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Services Grid bawah -->
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="bg-white rounded-2xl p-6 card-minimal service-card group fade-up text-center cursor-pointer"
+            style="animation-delay: 0.2s"
+            onclick="openServiceModal('stiker')"
+          >
+            <div
+              class="w-16 h-16 gradient-bg rounded-2xl flex items-center justify-center mx-auto mb-4 service-icon"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 2 2h8c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 mb-2">Stiker & Label</h3>
+            <p class="text-gray-600 text-sm mb-4">
+              Stiker kualitas tinggi dengan cutting presisi
+            </p>
+            <div
+              class="bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent font-bold text-sm group-hover:translate-x-1 transition-transform"
+            >
+              ✨ Lihat detail →
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-2xl p-6 card-minimal service-card group fade-up text-center cursor-pointer"
+            style="animation-delay: 0.3s"
+            onclick="openServiceModal('banner')"
+          >
+            <div
+              class="w-16 h-16 gradient-bg rounded-2xl flex items-center justify-center mx-auto mb-4 service-icon"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 mb-2">
+              Banner & Spanduk
+            </h3>
+            <p class="text-gray-600 text-sm mb-4">Banner outdoor tahan cuaca</p>
+            <div
+              class="bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent font-bold text-sm group-hover:translate-x-1 transition-transform"
+            >
+              ✨ Lihat detail →
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-2xl p-6 card-minimal service-card group fade-up text-center cursor-pointer"
+            style="animation-delay: 0.5s"
+            onclick="openServiceModal('design')"
+          >
+            <div
+              class="w-16 h-16 gradient-bg rounded-2xl flex items-center justify-center mx-auto mb-4 service-icon"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 mb-2">Desain Grafis</h3>
+            <p class="text-gray-600 text-sm mb-4">Jasa desain profesional</p>
+            <div
+              class="bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent font-bold text-sm group-hover:translate-x-1 transition-transform"
+            >
+              ✨ Lihat detail →
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-24 bg-white">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center mb-20 fade-up">
+          <div
+            class="inline-flex items-center space-x-2 bg-purple-50 text-purple-600 px-4 py-2 rounded-full text-sm font-medium mb-6"
+          >
+            <span>Portfolio</span>
+          </div>
+          <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
+            Karya Terbaik
+            <span class="gradient-text">Kami</span>
+          </h2>
+          <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+            Lihat hasil kerja berkualitas tinggi yang telah dipercaya berbagai
+            klien
+          </p>
+        </div>
+
+        <!-- Portfolio Gallery Grid -->
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+          <!-- Row 1 -->
+          <div class="group fade-up cursor-pointer">
+            <div
+              class="aspect-square rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300"
+            >
+              <img
+                src="asset/Bag2.png"
+                alt="Banner Event Musik"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                onerror="this.src='portfolio-placeholder.jpg'; this.alt='Portfolio image';"
+              />
+            </div>
+          </div>
+
+          <div
+            class="group fade-up cursor-pointer"
+            style="animation-delay: 0.1s"
+          >
+            <div
+              class="aspect-square rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300"
+            >
+              <img
+                src="asset/keychain2.png"
+                alt="Stiker Produk UMKM"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                onerror="this.src='portfolio-placeholder.jpg'; this.alt='Portfolio image';"
+              />
+            </div>
+          </div>
+
+          <div
+            class="group fade-up cursor-pointer"
+            style="animation-delay: 0.2s"
+          >
+            <div
+              class="aspect-square rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300"
+            >
+              <img
+                src="asset/keychain3.png"
+                alt="Merchandise Startup"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                onerror="this.src='portfolio-placeholder.jpg'; this.alt='Portfolio image';"
+              />
+            </div>
+          </div>
+
+          <div
+            class="group fade-up cursor-pointer"
+            style="animation-delay: 0.3s"
+          >
+            <div
+              class="aspect-square rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300"
+            >
+              <img
+                src="asset/Qubus. Cup.png"
+                alt="ID Card"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                onerror="this.src='portfolio-placeholder.jpg'; this.alt='Portfolio image';"
+              />
+            </div>
+          </div>
+
+          <!-- Row 2 -->
+          <div
+            class="group fade-up cursor-pointer"
+            style="animation-delay: 0.4s"
+          >
+            <div
+              class="aspect-square rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300"
+            >
+              <img
+                src="asset/T-Shirt.png"
+                alt="Branding Lengkap"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                onerror="this.src='portfolio-placeholder.jpg'; this.alt='Portfolio image';"
+              />
+            </div>
+          </div>
+
+          <div
+            class="group fade-up cursor-pointer"
+            style="animation-delay: 0.5s"
+          >
+            <div
+              class="aspect-square rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300"
+            >
+              <img
+                src="asset/Screenshot 2025-10-15 214648.png"
+                alt="Banner Premium"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                onerror="this.src='portfolio-placeholder.jpg'; this.alt='Portfolio image';"
+              />
+            </div>
+          </div>
+
+          <div
+            class="group fade-up cursor-pointer"
+            style="animation-delay: 0.6s"
+          >
+            <div
+              class="aspect-square rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300"
+            >
+              <img
+                src="asset/keychain1.png"
+                alt="Stiker Custom"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                onerror="this.src='portfolio-placeholder.jpg'; this.alt='Portfolio image';"
+              />
+            </div>
+          </div>
+
+          <div
+            class="group fade-up cursor-pointer"
+            style="animation-delay: 0.7s"
+          >
+            <div
+              class="aspect-square rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300"
+            >
+              <img
+                src="asset/Bag.png"
+                alt="Merchandise Premium"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                onerror="this.src='portfolio-placeholder.jpg'; this.alt='Portfolio image';"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-24 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center mb-20 fade-up">
+          <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
+            Mengapa Pilih
+            <span class="gradient-text">Cutella Studio?</span>
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="text-center fade-up">
+            <div
+              class="w-20 h-20 gradient-bg rounded-3xl flex items-center justify-center mx-auto mb-6"
+            >
+              <svg
+                class="w-10 h-10 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">
+              Kualitas Premium
+            </h3>
+            <p class="text-gray-600">
+              Teknologi terdepan dengan hasil yang memukau
+            </p>
+          </div>
+
+          <div class="text-center fade-up" style="animation-delay: 0.1s">
+            <div
+              class="w-20 h-20 gradient-bg rounded-3xl flex items-center justify-center mx-auto mb-6"
+            >
+              <svg
+                class="w-10 h-10 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.94-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">
+              Pengerjaan Cepat
+            </h3>
+            <p class="text-gray-600">Proses efisien dengan waktu tepat</p>
+          </div>
+
+          <div class="text-center fade-up" style="animation-delay: 0.2s">
+            <div
+              class="w-20 h-20 gradient-bg rounded-3xl flex items-center justify-center mx-auto mb-6"
+            >
+              <svg
+                class="w-10 h-10 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">
+              Pelayanan Ramah
+            </h3>
+            <p class="text-gray-600">Tim profesional siap membantu</p>
+          </div>
+
+          <div class="text-center fade-up" style="animation-delay: 0.3s">
+            <div
+              class="w-20 h-20 gradient-bg rounded-3xl flex items-center justify-center mx-auto mb-6"
+            >
+              <svg
+                class="w-10 h-10 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">
+              Harga Kompetitif
+            </h3>
+            <p class="text-gray-600">Kualitas tinggi dengan harga terjangkau</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-gray-900">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center mb-20 fade-up">
+          <h2 class="text-4xl lg:text-5xl font-bold text-white mb-6">
+            Mari Berkolaborasi
+          </h2>
+          <p class="text-xl text-gray-300 max-w-2xl mx-auto">
+            Siap mewujudkan proyek digital printing Anda. Hubungi Kami Segera!
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-5 gap-16">
+          <!-- Contact Info -->
+          <div class="lg:col-span-2 space-y-8 fade-up">
+            <div class="flex items-start space-x-4">
+              <div
+                class="w-12 h-12 gradient-bg rounded-2xl flex items-center justify-center flex-shrink-0"
+              >
+                <svg
+                  class="w-6 h-6 text-white"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">Alamat</h3>
+                <p class="text-gray-300">
+                  Jl. Raya Rungkut Madya, Gunung Anyar<br />Surabaya, Jawa Timur
+                  60294
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div
+                class="w-12 h-12 gradient-bg rounded-2xl flex items-center justify-center flex-shrink-0"
+              >
+                <svg
+                  class="w-6 h-6 text-white"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">Hubungi Kami</h3>
+                <p class="text-gray-300">+62 877-7605-8606</p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div
+                class="w-12 h-12 gradient-bg rounded-2xl flex items-center justify-center flex-shrink-0"
+              >
+                <svg
+                  class="w-6 h-6 text-white"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">Email</h3>
+                <p class="text-gray-300">cutellastudio@gmail.com</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="lg:col-span-3 fade-up" style="animation-delay: 0.2s">
+            <div class="bg-white rounded-3xl p-8">
+              <form id="contactForm" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                  <div>
+                    <label
+                      for="name"
+                      class="block text-sm font-semibold text-gray-900 mb-3"
+                      >Nama Lengkap</label
+                    >
+                    <input
+                      type="text"
+                      id="name"
+                      name="name"
+                      required
+                      class="w-full px-4 py-4 border border-gray-200 rounded-2xl focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      for="email"
+                      class="block text-sm font-semibold text-gray-900 mb-3"
+                      >Email</label
+                    >
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      required
+                      class="w-full px-4 py-4 border border-gray-200 rounded-2xl focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all"
+                    />
+                  </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                  <div>
+                    <label
+                      for="phone"
+                      class="block text-sm font-semibold text-gray-900 mb-3"
+                      >No. Telepon</label
+                    >
+                    <input
+                      type="tel"
+                      id="phone"
+                      name="phone"
+                      class="w-full px-4 py-4 border border-gray-200 rounded-2xl focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      for="service"
+                      class="block text-sm font-semibold text-gray-900 mb-3"
+                      >Layanan</label
+                    >
+                    <select
+                      id="service"
+                      name="service"
+                      class="w-full px-4 py-4 border border-gray-200 rounded-2xl focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all"
+                    >
+                      <option value="">Pilih Layanan</option>
+                      <option value="banner">Banner & Spanduk</option>
+                      <option value="stiker">Stiker & Label</option>
+                      <option value="merchandise">Merchandise</option>
+                      <option value="idcard">ID Card & Kartu Nama</option>
+
+                      <option value="design">Desain Grafis</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label
+                    for="message"
+                    class="block text-sm font-semibold text-gray-900 mb-3"
+                    >Ceritakan Proyek Anda</label
+                  >
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    class="w-full px-4 py-4 border border-gray-200 rounded-2xl focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all"
+                    placeholder="Jelaskan detail proyek, ukuran, jumlah, dan timeline yang dibutuhkan..."
+                  ></textarea>
+                </div>
+
+                <button
+                  type="submit"
+                  class="w-full gradient-bg text-white py-4 px-8 rounded-2xl font-semibold minimal-button hover:shadow-xl transition-all"
+                >
+                  Kirim Pesan
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="grid md:grid-cols-4 gap-12 mb-12">
+          <div class="md:col-span-2">
+            <div class="flex items-center space-x-3 mb-6">
+              <div
+                class="w-10 h-10 rounded-xl flex items-center justify-center"
+              >
+                <img
+                  src="asset/combine-logo.png"
+                  alt="Cutella Studio"
+                  class="w-15 h-12"
+                />
+              </div>
+
+              <span class="text-2xl font-bold text-white">Cutella Studio</span>
+            </div>
+            <p class="text-gray-400 mb-8 max-w-md leading-relaxed">
+              Partner terpercaya untuk semua kebutuhan digital printing
+              berkualitas tinggi
+            </p>
+            <div class="flex space-x-4">
+              <!-- TIKTOK -->
+              <a
+                href="https://www.tiktok.com/@cutella.studio"
+                class="w-10 h-10 bg-gray-800 rounded-xl flex items-center justify-center text-gray-400 hover:text-purple-400 hover:bg-gray-700 transition-all"
+              >
+                <span class="[&>svg]:h-5 [&>svg]:w-5">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="currentColor"
+                    viewBox="0 0 448 512"
+                  >
+                    <path
+                      d="M448 209.9a210.1 210.1 0 0 1 -122.8-39.3V349.4A162.6 162.6 0 1 1 185 188.3V278.2a74.6 74.6 0 1 0 52.2 71.2V0l88 0a121.2 121.2 0 0 0 1.9 22.2h0A122.2 122.2 0 0 0 381 102.4a121.4 121.4 0 0 0 67 20.1z"
+                    />
+                  </svg>
+                </span>
+              </a>
+              <!-- IG -->
+              <a
+                href="https://www.instagram.com/cutella.studio/"
+                class="w-10 h-10 bg-gray-800 rounded-xl flex items-center justify-center text-gray-400 hover:text-purple-400 hover:bg-gray-700 transition-all"
+              >
+                <span class="[&>svg]:h-5 [&>svg]:w-5">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="currentColor"
+                    viewBox="0 0 448 512"
+                  >
+                    <path
+                      d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"
+                    />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-bold text-white mb-6">Layanan</h3>
+            <ul class="space-y-3 text-gray-400">
+              <li>
+                <a href="#" class="hover:text-purple-400 transition-colors"
+                  >Banner & Spanduk</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-purple-400 transition-colors"
+                  >Stiker & Label</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-purple-400 transition-colors"
+                  >Merchandise</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-purple-400 transition-colors"
+                  >ID Card</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-bold text-white mb-6">Kontak</h3>
+            <ul class="space-y-3 text-gray-400">
+              <li>+62 877-7605-8606</li>
+              <li>cutellastudio@gmail.com</li>
+              <li>Jl. Raya Rungkut Madya<br />Surabaya, Jawa Timur 60294</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-gray-800 pt-8 text-center">
+          <p class="text-gray-400">
+            &copy; 2025 Cutella Studio. Semua hak cipta dilindungi.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Portfolio Modal -->
+    <div
+      id="portfolioModal"
+      class="fixed inset-0 bg-black bg-opacity-50 backdrop-blur-sm z-50 hidden"
+    >
+      <div class="flex items-center justify-center min-h-full p-4">
+        <div
+          class="bg-white rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-y-auto"
+        >
+          <div class="p-8">
+            <!-- Modal Header -->
+            <div class="flex justify-between items-start mb-10">
+              <div class="flex-1">
+                <h2
+                  id="modalTitle"
+                  class="text-4xl font-bold text-gray-900 mb-3"
+                ></h2>
+                <p
+                  id="modalSubtitle"
+                  class="text-lg text-gray-600 leading-relaxed"
+                ></p>
+              </div>
+              <button
+                onclick="closePortfolioModal()"
+                class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center hover:bg-gray-200 transition-colors ml-6 flex-shrink-0"
+              >
+                <svg
+                  class="w-6 h-6 text-gray-600"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+                  />
+                </svg>
+              </button>
+            </div>
+
+            <!-- Modal Content -->
+            <div id="modalContent" class="space-y-8">
+              <!-- Content will be dynamically loaded here -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service Modal -->
+    <div
+      id="serviceModal"
+      class="fixed inset-0 bg-black bg-opacity-50 backdrop-blur-sm z-50 hidden"
+    >
+      <div class="flex items-center justify-center min-h-full p-4">
+        <div
+          class="bg-white rounded-3xl max-w-5xl w-full max-h-[90vh] overflow-y-auto"
+        >
+          <div class="p-8">
+            <!-- Modal Header -->
+            <div class="flex justify-between items-start mb-10">
+              <div class="flex-1">
+                <h2
+                  id="serviceModalTitle"
+                  class="text-4xl font-bold text-gray-900 mb-3"
+                ></h2>
+                <p
+                  id="serviceModalSubtitle"
+                  class="text-lg text-gray-600 leading-relaxed"
+                ></p>
+              </div>
+              <button
+                onclick="closeServiceModal()"
+                class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center hover:bg-gray-200 transition-colors ml-6 flex-shrink-0"
+              >
+                <svg
+                  class="w-6 h-6 text-gray-600"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+                  />
+                </svg>
+              </button>
+            </div>
+
+            <!-- Modal Content -->
+            <div id="serviceModalContent" class="space-y-8">
+              <!-- Content will be dynamically loaded here -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
